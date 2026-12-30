@@ -1,0 +1,17 @@
+{
+  "name": "forge-gym",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Entrada de la única aplicación móvil Forge Gym",
+  "scripts": {
+    "start": "npm --prefix mobile start",
+    "android": "npm --prefix mobile run android",
+    "ios": "npm --prefix mobile run ios",
+    "setup": "npm --prefix mobile ci",
+    "test": "npm --prefix mobile test",
+    "typecheck": "npm --prefix mobile run typecheck",
+    "lint": "npm --prefix mobile run lint",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "catalog": "npm --prefix mobile run catalog"
+  }
+}
